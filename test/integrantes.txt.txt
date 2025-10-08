@@ -1,0 +1,17 @@
+NombreDeEquipo='Krakers';
+
+NombreIntegrantes=
+Derek=#1;
+Fernando=#2;
+Diego=#3;
+
+GustosoIntegrantes=
+Dereck=DevilNeverCry;
+Ferando=FAE;
+Diego=ResidentEvil;
+
+NombreGit=
+Derek=derekh2309;
+Fernando=Iloveupthat-99;
+Diego=drCupueran;
+
