@@ -5,4 +5,5 @@ saludar=function(){
     let caja2=valorCaja2.value;
     let saludo=generarSaludo(caja1,caja2);
     console.log(saludo);
+    document.getElementById("saludo").innerText = saludo
 }
