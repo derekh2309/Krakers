@@ -3,16 +3,24 @@
     <head>
         <script src="test.js"></script>
         <script src="serviciosTest.js"></script>
-
+        <link href="test.css" rel="stylesheet"></link>
     </head>
     <body>
-        <h2>Ingrese su nombre</h2>
-        <input type="text" id="txtNombre"/>
-        <h2>Ingrese su apellido</h2>
-        <input type="text" id="txtApeliido"/>
-        <input type="button" value="SALUDO" onclick="saludar();"/>
-
-        <h4 id="saludo"></h4>
-        
+        <div class="content">
+            <div class="nombre">
+                <h2>Ingrese su nombre</h2>
+                <input type="text" id="txtNombre"/>
+            </div>
+            <div class="apellido">
+                <h2>Ingrese su apellido</h2>
+                <input type="text" id="txtApeliido"/>
+            </div>
+        </div>
+        <div class="boton">
+                <input type="button" value="SALUDO" class="boton" onclick="saludar();"/>
+        </div>
+        <div class="saludo">
+                <h4 id="saludo"></h4>
+        </div>
     </body>
 </html>
